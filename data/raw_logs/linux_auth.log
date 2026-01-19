@@ -1,0 +1,7 @@
+Jan 15 09:55:01 Failed password for root from 192.168.1.30
+Jan 15 09:55:15 Failed password for root from 192.168.1.30
+Jan 15 09:55:30 Failed password for root from 192.168.1.30
+Jan 15 09:55:45 Failed password for root from 192.168.1.30
+Jan 15 09:56:00 Failed password for root from 192.168.1.30
+Jan 15 09:56:30 Accepted password for root from 192.168.1.30
+Jan 15 10:01:00 sudo: root executed /bin/bash

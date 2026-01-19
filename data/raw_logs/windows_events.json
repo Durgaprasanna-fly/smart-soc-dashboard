@@ -1,0 +1,58 @@
+[
+  {
+    "timestamp": "2026-01-15T09:55:00",
+    "event_id": 4625,
+    "username": "admin",
+    "ip": "192.168.1.25",
+    "message": "Failed login attempt"
+  },
+  {
+    "timestamp": "2026-01-15T09:56:10",
+    "event_id": 4625,
+    "username": "admin",
+    "ip": "192.168.1.25",
+    "message": "Failed login attempt"
+  },
+  {
+    "timestamp": "2026-01-15T09:57:20",
+    "event_id": 4625,
+    "username": "admin",
+    "ip": "192.168.1.25",
+    "message": "Failed login attempt"
+  },
+  {
+    "timestamp": "2026-01-15T09:58:30",
+    "event_id": 4625,
+    "username": "admin",
+    "ip": "192.168.1.25",
+    "message": "Failed login attempt"
+  },
+  {
+    "timestamp": "2026-01-15T09:59:40",
+    "event_id": 4625,
+    "username": "admin",
+    "ip": "192.168.1.25",
+    "message": "Failed login attempt"
+  },
+  {
+    "timestamp": "2026-01-15T10:00:50",
+    "event_id": 4624,
+    "username": "admin",
+    "ip": "192.168.1.25",
+    "message": "Successful login"
+  },
+  {
+    "timestamp": "2026-01-15T10:05:00",
+    "event_id": 4672,
+    "username": "admin",
+    "ip": "192.168.1.25",
+    "message": "Special privileges assigned to new logon"
+  },
+  {
+    "timestamp": "2026-01-15T10:07:00",
+    "event_id": 4688,
+    "username": "admin",
+    "ip": "192.168.1.25",
+    "message": "PowerShell executed encoded command"
+  }
+]

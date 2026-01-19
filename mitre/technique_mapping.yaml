@@ -1,0 +1,10 @@
+T1110:
+  name: Brute Force
+  severity: High
+  confidence: 0.9
+  events: [4625, 1001]
+
+T1068:
+  name: Privilege Escalation
+  severity: Critical
+  confidence: 0.85

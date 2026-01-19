@@ -1,0 +1,9 @@
+pandas
+numpy
+streamlit
+plotly
+pyyaml
+elasticsearch
+requests
+sqlite-utils
+scikit-learn

@@ -1,0 +1,11 @@
+risk:
+  brute_force_threshold: 5
+  high_risk_score: 70
+
+correlation:
+  time_window_minutes: 15
+
+assets:
+  critical_ips:
+    - 192.168.1.10
+    - 192.168.1.20
